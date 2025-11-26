@@ -1,0 +1,30 @@
+/* In App.css (or index.css) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  /* Your palette mapped to Bootstrap variables */
+  --bs-primary: #6ec2b9;    /* Dark Teal */
+  --bs-primary-rgb: 89, 153, 147;
+  
+  --bs-secondary: #AECAC5;  /* Light Teal */
+  --bs-secondary-rgb: 174, 202, 197;
+  
+  --bs-warning: #F8BE64;    /* Gold */
+  --bs-warning-rgb: 248, 190, 100;
+
+  --bs-info: #FDB9A5;      /* Peach */
+  --bs-info-rgb: 253, 185, 165;
+  
+  /* Standard Bootstrap colors for success/danger */
+  --bs-success: #198754;
+  --bs-danger: #dc3545;
+}
+
+body {
+  background-color: #f2f2f9;
+  font-family: 'Roboto', sans-serif;
+}
+
+.letter-spacing-1 {
+  letter-spacing: 1px;
+}

@@ -1,0 +1,62 @@
+
+:root{
+  --purple:#45b3a9;
+  --light-bg:#f5f6fa;
+}
+
+body{ background-color: var(--light-bg); }
+
+.sidebar{
+  width: 72px; background:#3fb3a9; color:#b8c1cc; min-height:100vh;
+}
+.sidebar .nav-link{ color:#010a09; padding:1rem 0; text-align:center; }
+.sidebar .nav-link.active, .sidebar .nav-link:hover{ color:#fff; }
+
+.topbar{
+  background:#fff; border-bottom:1px solid #e9ecef;
+}
+.search-input{ max-width:420px; }
+.kpi-card .icon{
+  font-size:1.4rem; width:42px; height:42px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.btn-purple{ background:var(--purple); border-color:var(--purple); color:#fff; }
+.btn-outline-purple{ border-color:var(--purple); color:var(--purple); }
+.btn-outline-purple:hover{ background:var(--purple); color:#fff; }
+.card{ border:none; border-radius:12px; }
+.table thead th{ font-weight:600; color:#6c757d; }
+
+
+.custom-button {
+  background-color: #ffffffb3;
+  color: #448782;
+  border: none;
+}
+
+.custom-button:hover {
+  background-color: #fdbba5; 
+}
+
+.custom-button-gold {
+  background-color: #f7be64;
+  color: white;
+  border: none;
+}
+
+.custom-button-gold:hover {
+  background-color: #fdbba5;
+  color: black; 
+}
+
+.custom-button-cyan{
+  background-color: #448782;
+  color: white;
+  border: none;
+}
+
+.custom-button-cyan:hover {
+  background-color: #fdbba5;
+  
+}
+
+
